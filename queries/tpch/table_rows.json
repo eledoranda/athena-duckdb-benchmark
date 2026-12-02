@@ -1,0 +1,32 @@
+{
+ "10GB": {
+  "nation": 25,
+  "region": 5,
+  "partsupp": 8000000,
+  "customer": 1500000,
+  "orders": 15000000,
+  "part": 2000000,
+  "lineitem": 59986052,
+  "supplier": 100000
+ },
+ "100GB": {
+  "nation": 25,
+  "supplier": 1000000,
+  "part": 20000000,
+  "region": 5,
+  "customer": 15000000,
+  "orders": 150000000,
+  "lineitem": 600037902,
+  "partsupp": 80000000
+ },
+ "3TB": {
+  "region": 5,
+  "nation": 25,
+  "supplier": 30000000,
+  "customer": 450000000,
+  "partsupp": 2400000000,
+  "part": 600000000,
+  "orders": 4500000000,
+  "lineitem": 18000048306
+ }
+}

@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+reports/
+.DS_Store
+logs/
+.kiro/
+article/
+previews/
